@@ -9,3 +9,14 @@ Filename: nclite_1.0.0-1_aarch64-3.10.ipk
 Size: 5159922
 SHA256sum: 8443ea04b192273c622d1fbf6b384994447f72ce7d92ba6acd833225d371e0d4
 
+Package: nclite
+Version: 1.1.0-1
+Section: utils
+Architecture: aarch64-3.10
+Installed-Size: 12780981
+Maintainer: nclite packaging <aad@demidovx.ru>
+Description: nclite
+Filename: nclite_1.1.0-1_aarch64-3.10.ipk
+Size: 5216607
+SHA256sum: 373792e05b64d52b6069da05172bac018956573af267cccc1800913d09d0e013
+
